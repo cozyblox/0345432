@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>izinet.com.ua</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #d4e9ff 0%, #ffffff 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .bubble {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            z-index: -1;
+            filter: blur(2px);
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid white;
+            border-radius: 40px;
+            padding: 50px;
+            width: 500px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo {
+            max-width: 180px;
+            margin-bottom: 30px;
+        }
+
+        /* ТЕКСТ ТУТ */
+        .description {
+            font-size: 1.1em;
+            color: #2c5d8f;
+            line-height: 1.5;
+            margin-bottom: 35px;
+            font-weight: 600;
+        }
+
+        .btn {
+            display: inline-block;
+            position: relative;
+            padding: 15px 35px;
+            font-size: 1em;
+            font-weight: 900;
+            color: white;
+            text-decoration: none;
+            background: linear-gradient(180deg, #38b6ff 0%, #0070ff 48%, #005cf5 50%, #0066ff 100%);
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0, 92, 245, 0.3);
+            transition: 0.2s;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 10%;
+            width: 80%;
+            height: 40%;
+            background: linear-gradient(180deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.1) 100%);
+            border-radius: 20px;
+        }
+
+        .btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0, 92, 245, 0.4);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            font-size: 0.9em;
+            color: #4682b4;
+            line-height: 1.7;
+        }
+
+        .contact-item {
+            display: block;
+            text-decoration: none;
+            color: #4682b4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bubble" style="width: 200px; height: 200px; top: 10%; left: 5%;"></div>
+    <div class="bubble" style="width: 150px; height: 150px; bottom: 10%; right: 5%;"></div>
+
+    <div class="container">
+        <img src="https://my.izinet.cloud/themes/logo.png" alt="izinet logo" class="logo">
+        
+        <div class="description">
+            Замовляйте якісний хостинг, домени, сервери, SSL сертифікати, VPN та інше на нашому новому порталі.
+        </div>
+        
+        <a href="https://izinet.cloud" class="btn">ПЕРЕЙТИ НА IZINET.CLOUD</a>
+
+        <footer>
+            <a href="mailto:info@izinet.cloud" class="contact-item">info@izinet.cloud</a>
+            <div>+380 93 380 30 33</div>
+            <div>+380 312 62 20 36</div>
+        </footer>
+    </div>
+
+</body>
+</html>
